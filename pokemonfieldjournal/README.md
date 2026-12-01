@@ -39,20 +39,20 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 ## 📸 Project Screenshots
 
 ### Homepage
-![Homepage](screenshots/1.jpg)
+![Homepage](screenshot/1.jpg)
 
 ### Cards
-![cards](screenshots/task2.jpg)
-![](screenshots/3.jpg)
+![cards](screenshot/task2.jpg)
+![](screenshot/3.jpg)
 
 
 ### search
-![Search and Filters](screenshots/4.jpg)
+![Search and Filters](screenshot/4.jpg)
 
 
 ### Mobile view
-![Mobile Grid Response](screenshots/6.jpg)
-![](screenshots/7.jpg)
+![Mobile Grid Response](screenshot/6.jpg)
+![](screenshot/7.jpg)
 
 
 

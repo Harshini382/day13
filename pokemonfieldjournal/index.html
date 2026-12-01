@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Field Notes | Pokémon Archive</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">FIELD NOTES<span>.</span></a>
+
+        <div class="nav-label">
+            THE POKÉMON ARCHIVE
+        </div>
+
+        <a href="#collection" class="nav-link">Collection ↗</a>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+
+        <div class="hero-text">
+
+            <span class="eyebrow">AN ILLUSTRATED FIELD GUIDE · VOL. 01</span>
+
+            <h1>
+                A little world,<br>
+                <em>full of wonder.</em>
+            </h1>
+
+            <p>
+                Step into the fascinating world of Pokémon.
+                Discover their characteristics, types and
+                little details through this growing field journal.
+            </p>
+
+            <a href="#collection" class="hero-button">
+                Explore the collection ↓
+            </a>
+
+        </div>
+
+        <div class="hero-art">
+            <div class="art-circle"></div>
+
+            <img
+                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                alt="Bulbasaur illustration"
+            >
+
+            <span class="art-caption">
+                FIG. 001 — THE SEED POKÉMON
+            </span>
+        </div>
+
+        <span class="hero-number">001 — 020</span>
+
+    </header>
+
+    <!-- Collection -->
+    <main class="container" id="collection">
+
+        <section class="collection-heading">
+
+            <div>
+                <span class="eyebrow">THE SPECIMEN COLLECTION</span>
+                <h2>Meet the Pokémon.</h2>
+                <p>A closer look at the first 20 discoveries.</p>
+            </div>
+
+            <span class="collection-count">ARCHIVE / 001–020</span>
+
+        </section>
+
+        <!-- Search -->
+        <section class="toolbar">
+
+            <div class="search-box">
+                <span>⌕</span>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by Pokémon name..."
+                    aria-label="Search Pokémon"
+                >
+
+                <span class="search-shortcut">SEARCH</span>
+            </div>
+
+        </section>
+
+        <!-- Loading / Error / Empty -->
+        <div id="status" class="status" role="status">
+            Preparing your field journal...
+        </div>
+
+        <!-- Cards -->
+        <section
+            id="pokemonContainer"
+            class="pokemon-grid"
+        ></section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">FIELD NOTES.</div>
+
+        <p>
+            A small archive dedicated to a wonderful world.
+        </p>
+
+        <div class="footer-bottom">
+            <span>MADE WITH CURIOSITY</span>
+            <span>POWERED BY POKEAPI</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

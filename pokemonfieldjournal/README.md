@@ -42,7 +42,7 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 ![Homepage](screenshot/1.jpg)
 
 ### Cards
-![cards](screenshot/task2.jpg)
+![cards](screenshot/2.jpg)
 ![](screenshot/3.jpg)
 
 

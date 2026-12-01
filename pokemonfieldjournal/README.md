@@ -36,7 +36,24 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 3. Open index.html using Live Server.
 4. Enjoy exploring Pokémon!
 
-## Screenshot
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/1.jpg)
+
+### Cards
+![cards](screenshots/task2.jpg)
+![](screenshots/3.jpg)
+
+
+### search
+![Search and Filters](screenshots/4.jpg)
+
+
+### Mobile view
+![Mobile Grid Response](screenshots/6.jpg)
+![](screenshots/7.jpg)
+
 
 
 ## Author

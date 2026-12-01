@@ -36,8 +36,17 @@ https://images-api.nasa.gov/search?q=space&media_type=image&page_size=40
 4. Right-click index.html.
 5. Select Open with Live Server.
 
-## Screenshot
-Add your website screenshot here.
+## 📸 Project Screenshots
+
+### Homepage
+![Space Explorer Homepage](screenshots/task1.png)
+
+### Space Discoveries
+![Space Discoveries](screenshots/task2.png)
+
+### About
+![Search and Filters](screenshots/task3.png)
+
 
 ## Author
 Harshini G

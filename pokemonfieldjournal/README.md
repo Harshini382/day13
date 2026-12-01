@@ -38,6 +38,8 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 
 ## 📸 Project Screenshots
 
+### Part A
+
 ### Homepage
 ![Homepage](screenshot/1.jpg)
 
@@ -54,6 +56,11 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 ![Mobile Grid Response](screenshot/6.jpg)
 ![](screenshot/7.jpg)
 
+### Part B
+![Sorting – A to Z / Z to A](screenshot/8.png)
+
+![Pagination – Previous / Next](screenshot/9.jpg)
+![](screenshot/10.jpg)
 
 
 ## Author

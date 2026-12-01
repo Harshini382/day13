@@ -57,9 +57,9 @@ https://pokeapi.co/api/v2/pokemon?limit=20
 ![](screenshot/7.jpg)
 
 ### Part B
-![Sorting – A to Z / Z to A](screenshot/8.png)
+![Sorting](screenshot/8.png)
 
-![Pagination – Previous / Next](screenshot/9.jpg)
+![Pagination](screenshot/9.jpg)
 ![](screenshot/10.jpg)
 
 

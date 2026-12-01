@@ -554,3 +554,75 @@ footer p {
         gap: 12px;
     }
 }
+
+
+/* SORT DROPDOWN */
+
+#sortSelect {
+    padding: 14px 18px;
+    background: #FFFCF6;
+    color: #49382C;
+    border: 1px solid #D9CCBA;
+    border-radius: 5px;
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* PAGINATION */
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.pagination button {
+    padding: 12px 20px;
+    border: 1px solid #C5A98A;
+    background: #49382C;
+    color: #F7F2E9;
+    border-radius: 4px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #70553F;
+}
+
+.pagination button:disabled {
+    background: #EAE1D2;
+    color: #A39482;
+    border-color: #D9CCBA;
+    cursor: not-allowed;
+}
+
+#pageInfo {
+    color: #91765D;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    #sortSelect {
+        width: 100%;
+    }
+
+    .pagination {
+        gap: 10px;
+    }
+
+    .pagination button {
+        padding: 11px 13px;
+    }
+
+}
